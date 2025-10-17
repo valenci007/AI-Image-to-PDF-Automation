@@ -1,0 +1,6 @@
+output.pdf
+.venv/
+.idea/
+input_images/*
+*.xml
+*.pdf

@@ -70,3 +70,8 @@ Follow these steps to get started:
 2. **Implement a command-line interface** for running the program.
 3. **Add documentation** to explain the program's functionality.
 4. **Implement error handling** for handling edge cases.
+
+## How to Run the Program
+1. download images into the input_images folder
+2. run the program
+3. see the output in the output.pdf file
