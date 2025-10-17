@@ -6,7 +6,7 @@ from reportlab.lib.pagesizes import A4, LETTER
 from reportlab.lib.utils import ImageReader
 
 INPUT_DIR = "input_images"
-OUTPUT_PDF = "output.pdf"
+OUTPUT_PDF = "output_new.pdf"
 PAGE_SIZE = A4  # width, height in points (1 pt = 1/72 inch) 
 
 def preprocess_image(path):
